@@ -31,6 +31,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://daegu-tutoring.co.kr/tuition.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://daegu-tutoring.co.kr/news.html</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -195,6 +201,12 @@
   <url>
     <loc>https://daegu-tutoring.co.kr/news/%EB%8C%80%EA%B5%AC%EA%B5%90%EC%9C%A1%EC%B2%AD-2027%EC%97%AD%EB%9F%89%EA%B5%90%EC%9C%A1%EC%84%A4%EB%AA%85%ED%9A%8C.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daegu-tutoring.co.kr/news/%EB%8C%80%EA%B5%AC%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%A0%95%EC%8B%9C%EC%A7%91%EC%A4%91%EC%83%81%EB%8B%B4.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
